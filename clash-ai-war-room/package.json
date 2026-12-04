@@ -1,0 +1,12 @@
+{
+  "name": "clash-of-clans-ai-war-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous Team of AI Problem-Solvers for Clash of Clans",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "dev:backend": ".venv\\Scripts\\python.exe -m uvicorn backend.main:app --reload --port 8000",
+    "test:backend": ".venv\\Scripts\\python.exe -m pytest -v"
+  }
+}

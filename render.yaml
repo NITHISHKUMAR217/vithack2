@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: clash-of-clans-ai-war-room
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: VISION_MODEL
+        value: gpt-4o-mini
